@@ -1,0 +1,25 @@
+{
+  "project": "Day 79 - SupplierRisk Score",
+  "task": "pre_shipment_late_delivery_risk_scoring",
+  "seed": 42,
+  "smoke_test": false,
+  "device": "cuda",
+  "python_version": "3.13.16",
+  "torch_version": "2.11.0+cu130",
+  "data_dir": "/kaggle/input/datasets/wafabila/day-79-dataset/day79_supplierrisk_score",
+  "dropped_leakage_columns": [
+    "Days for shipping (real)",
+    "Delivery Status",
+    "shipping date (DateOrders)",
+    "Order Status"
+  ],
+  "upstream_sources": {
+    "dataco_mendeley_original": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+    "dataco_kaggle_mirror": "https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis",
+    "ecommerce_shipping_kaggle": "https://www.kaggle.com/datasets/prachi13/customer-analytics",
+    "supply_chain_leadtime_defect": "https://raw.githubusercontent.com/AshaoluV/Supply-Chain-Project/main/supply_chain_data.csv"
+  },
+  "mlp_epochs": 16,
+  "mlp_batch_size": 512,
+  "mlp_lr": 0.0015
+}

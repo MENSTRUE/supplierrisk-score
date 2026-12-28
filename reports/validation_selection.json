@@ -1,0 +1,9 @@
+{
+  "selection_metric": "roc_auc",
+  "tie_breaker": "pr_auc",
+  "champion_model": "mlp_pytorch",
+  "optimal_threshold": 0.31,
+  "val_roc_auc": 0.7292107573093489,
+  "val_pr_auc": 0.8029774586503878,
+  "val_f1": 0.7032382078959042
+}

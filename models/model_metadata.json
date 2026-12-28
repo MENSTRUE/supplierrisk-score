@@ -1,0 +1,77 @@
+{
+  "project": "Day 79 - SupplierRisk Score",
+  "champion_model": "mlp_pytorch",
+  "classes": [
+    "on_time_delivery",
+    "late_delivery_risk"
+  ],
+  "optimal_threshold": 0.31,
+  "n_processed_features": 68,
+  "dropped_leakage_columns": [
+    "Days for shipping (real)",
+    "Delivery Status",
+    "shipping date (DateOrders)",
+    "Order Status"
+  ],
+  "onnx_validation": {
+    "onnx_file": "supplier_risk_score.onnx",
+    "ir_version": 10,
+    "opset": 17,
+    "input_name": "order_features",
+    "max_abs_diff": 5.960464477539063e-08,
+    "passed": true,
+    "median_ms_cpu": 0.0238
+  },
+  "test_metrics": {
+    "roc_auc": 0.7418183047619029,
+    "pr_auc": 0.8149783669831057,
+    "f1": 0.711042006022015,
+    "precision": 0.562256049960968,
+    "recall": 0.966908309840247,
+    "balanced_acc": 0.5231060718399166,
+    "accuracy": 0.5676354370545441,
+    "threshold": 0.31
+  },
+  "top_features": [
+    {
+      "feature": "cat__Shipping Mode_First Class",
+      "importance": 2.056767
+    },
+    {
+      "feature": "cat__Shipping Mode_Same Day",
+      "importance": 1.584934
+    },
+    {
+      "feature": "cat__Shipping Mode_Standard Class",
+      "importance": 0.737141
+    },
+    {
+      "feature": "cat__Shipping Mode_Second Class",
+      "importance": 0.42777
+    },
+    {
+      "feature": "num__Days for shipment (scheduled)",
+      "importance": 0.372675
+    },
+    {
+      "feature": "cat__Type_TRANSFER",
+      "importance": 0.30656
+    },
+    {
+      "feature": "cat__Order Region_Canada",
+      "importance": 0.26298
+    },
+    {
+      "feature": "cat__Type_DEBIT",
+      "importance": 0.170397
+    },
+    {
+      "feature": "cat__Type_PAYMENT",
+      "importance": 0.169571
+    },
+    {
+      "feature": "cat__Order Region_Central Africa",
+      "importance": 0.148273
+    }
+  ]
+}

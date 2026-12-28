@@ -1,0 +1,22 @@
+{
+  "split_strategy": "Dropped post-shipment leakage columns + strict chronological 70/15/15 split by order date",
+  "dropped_leakage_columns": [
+    "Days for shipping (real)",
+    "Delivery Status",
+    "shipping date (DateOrders)",
+    "Order Status"
+  ],
+  "train_date_range": [
+    "2015-01-01",
+    "2017-01-08"
+  ],
+  "val_date_range": [
+    "2017-01-08",
+    "2017-06-14"
+  ],
+  "test_date_range": [
+    "2017-06-14",
+    "2018-01-31"
+  ],
+  "verified_chronological": true
+}

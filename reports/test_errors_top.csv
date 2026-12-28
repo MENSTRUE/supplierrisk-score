@@ -1,0 +1,26 @@
+Shipping Mode,Market,Days for shipment (scheduled),Sales,target,pred_prob
+First Class,Europe,1,99.95999908,0,0.9345
+First Class,Pacific Asia,1,293.0400085,0,0.9343
+First Class,Europe,1,199.9900055,0,0.9338
+First Class,Europe,1,199.9900055,0,0.9304
+First Class,Europe,1,199.9900055,0,0.9263
+First Class,Europe,1,299.9899902,0,0.9243
+First Class,Pacific Asia,1,11.28999996,0,0.924
+First Class,Pacific Asia,1,293.0400085,0,0.9225
+First Class,Europe,1,199.9900055,0,0.922
+First Class,Europe,1,149.9400024,0,0.9192
+First Class,Pacific Asia,1,39.75,0,0.9187
+First Class,Europe,1,129.9900055,0,0.9185
+Second Class,Pacific Asia,2,39.75,0,0.9182
+First Class,Europe,1,200.0,0,0.9167
+First Class,Europe,1,129.9900055,0,0.9162
+First Class,Europe,1,100.0,0,0.9157
+First Class,Europe,1,199.9900055,0,0.9142
+Second Class,Pacific Asia,2,84.40000153,0,0.9125
+First Class,Europe,1,299.980011,0,0.9111
+First Class,Europe,1,129.9900055,0,0.9094
+First Class,Europe,1,119.9700012,0,0.9093
+Second Class,Pacific Asia,2,39.75,0,0.9089
+First Class,Europe,1,99.95999908,0,0.9073
+First Class,Europe,1,199.9199982,0,0.9068
+First Class,Europe,1,299.9700012,0,0.9064

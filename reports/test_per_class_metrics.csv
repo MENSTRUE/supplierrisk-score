@@ -1,0 +1,3 @@
+class,precision,recall,f1,support
+on_time_delivery,0.662097,0.079304,0.141642,12181
+late_delivery_risk,0.562256,0.966908,0.711042,14898

@@ -1,0 +1,4 @@
+flowchart LR
+  A[Pre-Shipment Order & Logistics CSV] --> B[ColumnTransformer: StandardScaler + OneHotEncoder]
+  B --> C[ONNX Runtime CPU: supplier_risk_score.onnx]
+  C --> D[Late Delivery Risk Probability + Supplier Risk Tier + Mitigation Queue]

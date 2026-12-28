@@ -1,0 +1,23 @@
+{
+  "primary_source": "DataCoSupplyChainDataset.csv",
+  "total_orders": 180519,
+  "overall_late_rate": 0.5483,
+  "numeric_features": [
+    "Days for shipment (scheduled)",
+    "Order Item Quantity",
+    "Order Item Discount Rate",
+    "Order Item Product Price",
+    "Sales",
+    "order_month",
+    "order_dow"
+  ],
+  "categorical_features": [
+    "Type",
+    "Shipping Mode",
+    "Market",
+    "Order Region",
+    "Customer Segment",
+    "Department Name",
+    "Category Name"
+  ]
+}

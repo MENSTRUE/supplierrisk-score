@@ -1,0 +1,93 @@
+{
+  "data_dir": "/kaggle/input/datasets/wafabila/day-79-dataset/day79_supplierrisk_score",
+  "files": [
+    {
+      "file": "DataCoSupplyChainDataset.csv",
+      "size_bytes": 95910149,
+      "rows": 180519,
+      "columns": [
+        "Type",
+        "Days for shipping (real)",
+        "Days for shipment (scheduled)",
+        "Benefit per order",
+        "Sales per customer",
+        "Delivery Status",
+        "Late_delivery_risk",
+        "Category Id",
+        "Category Name",
+        "Customer City",
+        "Customer Country",
+        "Customer Email",
+        "Customer Fname",
+        "Customer Id",
+        "Customer Lname"
+      ]
+    },
+    {
+      "file": "DescriptionDataCoSupplyChain.csv",
+      "size_bytes": 3444,
+      "rows": 52,
+      "columns": [
+        "FIELDS",
+        "DESCRIPTION"
+      ]
+    },
+    {
+      "file": "ecommerce_shipping_delivery_risk.csv",
+      "size_bytes": 440462,
+      "rows": 10999,
+      "columns": [
+        "\u00ef\u00bb\u00bfID",
+        "Warehouse_block",
+        "Mode_of_Shipment",
+        "Customer_care_calls",
+        "Customer_rating",
+        "Cost_of_the_Product",
+        "Prior_purchases",
+        "Product_importance",
+        "Gender",
+        "Discount_offered",
+        "Weight_in_gms",
+        "Reached.on.Time_Y.N"
+      ]
+    },
+    {
+      "file": "supply_chain_leadtime_defect.csv",
+      "size_bytes": 16921,
+      "rows": 100,
+      "columns": [
+        "Product type",
+        "SKU",
+        "Price",
+        "Availability",
+        "Number of products sold",
+        "Revenue generated",
+        "Customer demographics",
+        "Stock levels",
+        "Lead times",
+        "Order quantities",
+        "Shipping times",
+        "Shipping carriers",
+        "Shipping costs",
+        "Supplier name",
+        "Location"
+      ]
+    },
+    {
+      "file": "tokenized_access_logs.csv",
+      "size_bytes": 95446364,
+      "rows": 469977,
+      "columns": [
+        "Product",
+        "Category",
+        "Date",
+        "Month",
+        "Hour",
+        "Department",
+        "ip",
+        "url"
+      ]
+    }
+  ],
+  "dataset_sources_txt": "Project : Day 79 - SupplierRisk Score\n================================================================\nOfficial Upstream Sources & Quick Audit:\n\n- File   : hf_supply_chain_dataset.csv\n  URL    : https://huggingface.co/datasets/saifhmb/supply-chain-dataset\n  Note   : Supply chain performance & delivery risk records\n  Status : FAILED (Dataset 'saifhmb/supply-chain-dataset' doesn't exist on the Hub or cannot be accessed.)\n  Audit  : -\n\n- File   : supplier_leadtime_defect_data.csv\n  URL    : https://raw.githubusercontent.com/amankharwal/Website-data/master/supply_chain_data.csv\n  Note   : Supplier lead times, defect rates, shipping times & inspection results\n  Status : FAILED (HTTP Error 404: Not Found)\n  Audit  : -\n\n=== PATCHED SOURCES (Day 79) ===\n\n- File   : hf_supplier_master_data.csv\n  URL    : https://huggingface.co/datasets/Fdddhhhill/supplier_master_data.csv\n  Note   : Enterprise supplier reliability & risk scoring dataset\n  Status : FAILED (The directory at hf://datasets/Fdddhhhill/supplier_master_data.csv@648f9bada69a5225005e8342bb545ab81734c25c doesn't contain any data files)\n  Audit  : -\n\n- File   : supply_chain_leadtime_defect.csv\n  URL    : https://raw.githubusercontent.com/AshaoluV/Supply-Chain-Project/main/supply_chain_data.csv\n  Note   : Supplier lead times, defect rates & inspection results\n  Status : SUCCESS\n  Audit  : rows=100 | cols(23)=['Product type', 'SKU', 'Price', 'Availability', 'Number of products sold', 'Revenue generated', 'Customer demographics', 'Stock levels']... | label[Inspection results]={'Pending': 41, 'Fail': 36, 'Pass': 23}\n\n=== MANUAL KAGGLE SOURCES (Day 79) ===\n- File   : ecommerce_shipping_delivery_risk.csv\n  URL    : https://www.kaggle.com/datasets/prachi13/customer-analytics\n  Status : SUCCESS\n- File   : DataCoSupplyChainDataset.csv\n  URL    : https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis\n  Status : SUCCESS\n"
+}
